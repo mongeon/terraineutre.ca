@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Terrain Neutre — Outils pour le sport amateur</title>
-  <meta name="description" content="Terrain Neutre regroupe des applications web pour le sport amateur : gestion des arbitres, des alignements (Mon Alignement, saison 2027) et des tournois.">
+  <meta name="description" content="Terrain Neutre regroupe des applications web pour le sport amateur : gestion des arbitres, des alignements (Mon Alignement, en pré-lancement pour la saison 2027) et des tournois.">
   <meta property="og:title" content="Terrain Neutre">
   <meta property="og:description" content="Des outils simples pour le sport amateur : arbitres, alignements et tournois.">
   <meta property="og:url" content="https://terrainneutre.ca">
@@ -80,6 +80,12 @@
     }
     h1 em { font-style: normal; color: var(--green); }
     .lede { margin-top: 1.25rem; font-size: clamp(1.05rem, 2.2vw, 1.2rem); color: var(--muted); max-width: 52ch; }
+
+    .annonce {
+      margin-top: 1.5rem; max-width: 52ch; padding: .8rem 1.1rem;
+      background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+    }
+    .annonce a { font-weight: 600; color: var(--green); }
 
     /* Cartes d'applications */
     .apps { padding-bottom: clamp(3rem, 8vw, 5rem); }
@@ -209,6 +215,7 @@
         <span class="eyebrow">Outils pour le sport amateur</span>
         <h1>Moins de paperasse, <em>plus de jeu.</em></h1>
         <p class="lede">Terrain Neutre regroupe des applications web conçues pour les organisations, les entraîneurs et les officiels du sport amateur au Québec.</p>
+        <p class="annonce"><strong>Nouveau :</strong> Mon Alignement, pour les entraîneurs de baseball, est en pré-lancement en vue de la saison 2027. <a href="https://monalignement.ca" rel="noopener">Découvrir Mon Alignement</a></p>
       </div>
     </section>
 
@@ -232,13 +239,13 @@
             </div>
           </a>
 
-          <!-- Mon Alignement : vitrine en ligne, application pour la saison 2027 -->
+          <!-- Mon Alignement : pré-lancement, pour la saison 2027 -->
           <a class="card ma" href="https://monalignement.ca" rel="noopener">
             <div class="ma-brand">
               <svg viewBox="0 0 100 100" aria-hidden="true"><g transform="rotate(45 50 50)"><rect x="16" y="16" width="19" height="19" rx="4.5" class="g"/><rect x="40.5" y="16" width="19" height="19" rx="4.5" class="g"/><rect x="65" y="16" width="19" height="19" rx="4.5" class="g"/><rect x="16" y="40.5" width="19" height="19" rx="4.5" class="g"/><rect x="40.5" y="40.5" width="19" height="19" rx="4.5" class="t"/><rect x="65" y="40.5" width="19" height="19" rx="4.5" class="g"/><rect x="16" y="65" width="19" height="19" rx="4.5" class="g"/><rect x="40.5" y="65" width="19" height="19" rx="4.5" class="g"/><rect x="65" y="65" width="19" height="19" rx="4.5" class="b"/></g></svg>
               Mon Alignement
             </div>
-            <span class="ma-pill">Bientôt disponible, pour la saison 2027</span>
+            <span class="ma-pill">Pré-lancement, pour la saison 2027</span>
             <h3>L'alignement de chaque match, prêt en quelques minutes.</h3>
             <p>Ordre des frappeurs et position de chaque joueur à chaque manche, puis l'équilibre du temps de jeu sur toute la saison.</p>
             <ul class="ma-points">
