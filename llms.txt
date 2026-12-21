@@ -15,3 +15,4 @@
 ## Pages
 
 - [Accueil](https://terrainneutre.ca/) (en français / in French)
+- [Politique de confidentialité](https://terrainneutre.ca/confidentialite) / [Privacy policy](https://terrainneutre.ca/en/privacy) : compte Terrain Neutre et Mon Alignement / Terrain Neutre account and Mon Alignement
