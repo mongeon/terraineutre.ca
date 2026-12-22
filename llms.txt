@@ -10,7 +10,7 @@
 
 - [Arbitres Baseball](https://arbitres.ca) : en ligne. Disponibilités, assignations, balance et fiabilité pour coordonner les arbitres de baseball d'une organisation. / Live. Availability, assignments, workload balance and reliability to coordinate an organization's baseball umpires. Détails / details: https://arbitres.ca/llms.txt
 - [Mon Alignement](https://monalignement.ca) : en pré-lancement, pour la saison 2027. Ordre des frappeurs et position de chaque joueur à chaque manche, règlements de Baseball Québec par défaut, équilibre du temps de jeu sur la saison. / In pre-launch, for the 2027 season. Batting order and every player's position for each inning, Baseball Québec regulations built in, balanced playing time over the season.
-- [GestionTournoi](https://gestiontournoi.ca) : bientôt, en construction. Horaire, résultats et classements des tournois de sport amateur, quel que soit le sport. / Coming soon, being built. Schedule, results and standings for amateur sports tournaments, whatever the sport. Détails / details: https://gestiontournoi.ca/llms.txt
+- [GestionTournoi](https://gestiontournoi.ca) : bientôt, en construction. Horaire, résultats, classements et tableau éliminatoire (« bracket ») des tournois de sport amateur, à la ronde ou éliminatoires, quel que soit le sport. / Coming soon, being built. Schedule, results, standings and bracket for amateur sports tournaments, round robin or elimination, whatever the sport. Détails / details: https://gestiontournoi.ca/llms.txt
 
 ## Pages
 
